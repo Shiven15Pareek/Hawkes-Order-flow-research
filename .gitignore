@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large datasets
+data/*.csv
+data/*.npz
+
+# Pickle files
+*.pkl
+
+# Environment files
+.env
+
+# System files
+.DS_Store
+Thumbs.db
